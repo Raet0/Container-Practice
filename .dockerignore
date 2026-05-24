@@ -1,0 +1,19 @@
+# todo el codigo que se va ignorar al momento de generar la imagne de dockker
+*.db
+*.sqlite3
+
+venv/
+.venv/
+env/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+.env.local
+.vscode/
+.idea/
+.DS_Store
+*.log
