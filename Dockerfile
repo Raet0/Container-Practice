@@ -21,7 +21,7 @@ WORKDIR /app
 # dependencias
 COPY requirements.txt .
 # instalar las dependencias
-RUN pip install --no--cache-dir -r requirements.txt gunicorn
+RUN pip install --no-cache-dir -r requirements.txt gunicorn
 # copiar el resto del codigo fuente
 COPY . .
 # asignar una propiedad a los archivos sin privilegios
